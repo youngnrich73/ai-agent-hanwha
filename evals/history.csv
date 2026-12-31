@@ -1,0 +1,11 @@
+﻿시각,label,문항 수,설정,hit,mrr,recall,초
+2026-12-15 10:44,v0.3-vector,32,k=4,0.875,0.802,0.854,0.31
+2026-12-16 09:17,v0.3-vector,32,k=4,0.875,0.802,0.854,0.44
+2026-12-16 11:34,v0.4-keyword,32,k=4 search=keyword,0.938,0.875,0.896,0.14
+2026-12-16 11:37,v0.4-hybrid,32,k=4 search=hybrid,0.969,0.893,0.932,0.43
+2026-12-16 16:11,v0.4-vector-rewrite,32,k=4 search=vector rewrite=rewrite,1.000,0.849,0.953,1.83
+2026-12-16 16:13,v0.4-hybrid-rewrite,32,k=4 search=hybrid rewrite=rewrite,1.000,0.964,0.953,1.80
+2026-12-16 16:15,v0.4-hybrid-multi,32,k=4 search=hybrid rewrite=multi,0.969,0.901,0.948,1.99
+2026-12-17 11:12,v0.4-hybrid-flash,32,k=4 search=hybrid rewrite=none reranker=flashrank,0.312,0.198,0.276,3.37
+2026-12-17 11:27,v0.4-hybrid-rewrite-ce,32,k=4 search=hybrid rewrite=rewrite reranker=cross-encoder,1.000,0.964,0.964,10.67
+2026-12-17 16:40,v0.4-r-hybrid-rewrite-ce,35,k=4 search=hybrid rewrite=rewrite reranker=cross-encoder,1.000,0.971,0.967,12.48

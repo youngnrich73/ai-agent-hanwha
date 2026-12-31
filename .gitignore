@@ -1,0 +1,37 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# .gitignore (맨 아래에 추가)
+
+# API 키
+.env
+.env.*
+!.env.example
+
+# 실행하면서 생기는 파일
+data/*.log
+data/*.json
+data/hr.db
+data/checkpoints.db
+data/checkpoints.db-*
+data/conversations/
+evals/results/
+data/vectordb*/
+data/practice_*/
+data/ragas_samples.jsonl
+models/
+
+# 편집기 · OS · 실습 배포 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ai_agent_step*.zip
